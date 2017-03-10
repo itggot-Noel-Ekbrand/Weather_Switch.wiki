@@ -1,38 +1,4 @@
-# Målanalys #
-
-## Beskrivning ##
-
-Alla applikationer har olika intressenter: beställaren och målgruppen/användarna.
-
-Oftast skiljer sig beställarens mål, det vill säga vad de vill uppnå med applikationen, från
-
-målgruppen/användarnas mål. Man brukar säga att det finns konflikter mellan beställarens mål
-
-och användarens mål.
-
-Målanalysens syfte är att identifiera intressenterna och deras mål och konflikter, inte att fundera
-
-på gränssnittets utseende.
-
-## 1 Genomförande ##
-
-## 1.1 Brainstorm ##
-
-Genom brainstorming skall ni analysera alla intressenters mål. När ni analyserar beställarens
-
-mål ska ni försöka förstå det bakomliggande företagets idéer och eventuella framtid - det vill
-
-säga, basera målen på vad nu upplever beställaren har för mål nu, men bygg vidare med
-
-eventuella nya mål ni kan tänka att den nya applikationen kan möjliggöra.
-
-## 1.2 Analys och urval ##
-
-Diskutera, analysera, kategorisera och välj ut de olika intressenterna och deras mål.
-
-## 2 Rapport ##
-
-## 2.1 Målanalys ##
+# 2. Målanalys #
 
 ## 2.2 Företag ##
 
