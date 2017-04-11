@@ -15,7 +15,7 @@ Hennes två barn gillar att vara ute på lekplatsen dock bara när det är solig
 
 **Sebastian Hellström**
 
-Sebastian är en 22-årig sportnörd, som tränar 6 dagar i veckan han gillar framförallt att löpträna utomhus. Han bor i skövde i en tvåa och jobbar som tandläkare, på fritiden tränar han ofta men har ett intresse för att samla gamla frimärken. 
+Sebastian är en 25-årig sportnörd, som tränar 6 dagar i veckan han gillar framförallt att löpträna utomhus. Han bor i skövde i en tvåa och jobbar som tandläkare, på fritiden tränar han ofta men har ett intresse för att samla gamla frimärken. 
 
 **Mål**
 
@@ -25,11 +25,11 @@ Hans mål är att kunna springa ute i solen minst en gång per dag i behagligt v
 
 Josephine är hemma med barnen en regnig söndag och båda hennes barn är ivriga att gå ut och leka på lekplatsen. Tyvärr så regnar det och Josephine orkar inte klä på sina barn regnkläder, istället använder hon Weather Switch och byter vädret över lekplatsen.
 
-Sebastian kommer hem kl. 17.00 han är taggad på att dra en springrunda dock är det vinter och kallt ute, han öppnar Weather Switch och använder personal mode som är att han kan bestämma vädret en kvadratmeter runt om sig själv. Nu är han redo att springa sin favoritrunda i skogen.
+Sebastian kommer hem kl. 17.00 han är taggad på att dra en springrunda dock är det vinter och kallt ute, han öppnar Weather Switch och använder personal mode som gör så att han kan bestämma vädret en kvadratmeter runt om sig själv. Nu är han redo att springa sin favoritrunda i skogen.
 
 Klockan är 9.00 och Josephine ska till jobbet, det spöregnar och hon vill inte bli blöt och förstöra hennes hår. Hon använder Weather Switch Personal Mode och gör det soligt en kvadratmeter runt sig själv.
 
-Lördag 14.00 och Sebastian ska gå på picknick med sin flickvän, detta har han sett framemot under flera veckor fast oturligt nogt regnar det därför använder han Weather Switch för att ändra vädret under ett visst område.
+Lördag 14.00 och Sebastian ska gå på picknick med sin flickvän, detta har han sett framemot under flera veckor fast oturligt nog är det bara 10°C ute då det är vår, då använder han Weather Switch för att ändra temperaturen. 
 
 
 
