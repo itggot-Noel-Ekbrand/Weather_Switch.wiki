@@ -23,13 +23,13 @@ Hans mål är att kunna springa ute i solen minst en gång per dag i behagligt v
 
 # Scenarios #
 
-Josephine är hemma med barnen en regnig söndag och båda hennes barn är ivriga att gå ut och leka på lekplatsen. Tyvärr så regnar det och Josephine orkar inte klä på sina barn regnkläder, istället använder hon Weather Switch och byter vädret över lekplatsen.
+Josephine är hemma med barnen en regnig söndag och båda hennes barn är ivriga att gå ut och leka på lekplatsen. Tyvärr så regnar det och Josephine orkar inte klä på sina barn regnkläder, istället använder hon Weather Switch och byter vädret till solsken över lekplatsen.
 
-Sebastian kommer hem kl. 17.00 han är taggad på att dra en springrunda dock är det vinter och kallt ute, han öppnar Weather Switch och använder personal mode som gör så att han kan bestämma vädret en kvadratmeter runt om sig själv. Nu är han redo att springa sin favoritrunda i skogen.
+Sebastian kommer hem kl. 17.00 han är taggad på att dra en springrunda dock är det vinter och kallt ute, han öppnar Weather Switch och använder personal mode som gör så att han kan bestämma vädret en kvadratmeter runt om sig själv. Han byter vädret till solsken och är nu han redo att springa sin favoritrunda i skogen.
 
 Klockan är 9.00 och Josephine ska till jobbet, det spöregnar och hon vill inte bli blöt och förstöra hennes hår. Hon använder Weather Switch Personal Mode och gör det soligt en kvadratmeter runt sig själv.
 
-Lördag 14.00 och Sebastian ska gå på picknick med sin flickvän, detta har han sett framemot under flera veckor fast oturligt nog är det bara 10°C ute då det är vår, då använder han Weather Switch för att ändra temperaturen. 
+Lördag 14.00 och Sebastian ska gå på picknick med sin flickvän, detta har han sett framemot under flera veckor fast oturligt nog är det bara 10°C ute då det är vår, då använder han Weather Switch för att ändra temperaturen till 22°C. 
 
 
 
