@@ -1,1 +1,1 @@
-Welcome to the Slutprojekt1 wiki!
+Welcome to the WeatherSwitch wiki!
