@@ -14,7 +14,7 @@ Appens största målgrupp är individer, framförallt små barns familjer men oc
 
 ## 2.5 Företagets mål ##
 
-Målet med appen är att underlätta individens vardag då den kan undvika oönskat väder. Självklart kommer detta kosta då flera personer vill ändra till sitt önskade väder, detta sker genom en auktion. Den som betalar mest får välja väder i en viss zon. Zonens storklek beror på hur mycket man betalar.  
+Målet med appen är att underlätta individens vardag då den kan undvika oönskat väder. Självklart kommer detta kosta då flera personer vill ändra till sitt önskade väder, detta sker genom en auktion. Den som betalar mest får välja väder i en viss zon. Zonens storlek beror på hur mycket man betalar.  
 
 ## 2.6 Eventuella konflikter mellan målen ##
 
